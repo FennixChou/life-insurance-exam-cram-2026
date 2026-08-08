@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人身保險業務員資格測驗 · 考前速記（法規＋實務）</title>
+<style>
+:root{
+  --bg:#F2ECDF; --surface:#FCFAF4; --surface-2:#F7F1E6; --ink:#22271F; --muted:#62665A;
+  --line:#E4DCCB; --primary:#34573B; --primary-strong:#274430; --primary-soft:rgba(52,87,59,.10);
+  --primary-line:rgba(52,87,59,.30); --clay:#8F6234; --warn:#96611B; --danger:#AF4636;
+  --warn-soft:rgba(150,97,27,.12); --danger-soft:rgba(175,70,54,.12);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#15170F; --surface:#1E2016; --surface-2:#24271B; --ink:#ECE9DE; --muted:#9D9B88;
+    --line:#2F3123; --primary:#9BC084; --primary-strong:#B4D49E; --primary-soft:rgba(155,192,132,.14);
+    --primary-line:rgba(155,192,132,.38); --clay:#CB9C6E; --warn:#E0AC5B; --danger:#E0806F;
+    --warn-soft:rgba(224,172,91,.15); --danger-soft:rgba(224,128,111,.15);
+  }
+}
+:root[data-theme="light"]{
+  --bg:#F2ECDF; --surface:#FCFAF4; --surface-2:#F7F1E6; --ink:#22271F; --muted:#62665A;
+  --line:#E4DCCB; --primary:#34573B; --primary-strong:#274430; --primary-soft:rgba(52,87,59,.10);
+  --primary-line:rgba(52,87,59,.30); --clay:#8F6234; --warn:#96611B; --danger:#AF4636;
+  --warn-soft:rgba(150,97,27,.12); --danger-soft:rgba(175,70,54,.12);
+}
+:root[data-theme="dark"]{
+  --bg:#15170F; --surface:#1E2016; --surface-2:#24271B; --ink:#ECE9DE; --muted:#9D9B88;
+  --line:#2F3123; --primary:#9BC084; --primary-strong:#B4D49E; --primary-soft:rgba(155,192,132,.14);
+  --primary-line:rgba(155,192,132,.38); --clay:#CB9C6E; --warn:#E0AC5B; --danger:#E0806F;
+  --warn-soft:rgba(224,172,91,.15); --danger-soft:rgba(224,128,111,.15);
+}
+*{box-sizing:border-box}
+html{font-size:16px}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Segoe UI","Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;
+  line-height:1.75; -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:900px; margin:0 auto; padding:32px 18px 72px}
+h1{font-size:1.55rem; font-weight:600; line-height:1.3; margin:0 0 6px}
+h2{font-size:1.2rem; font-weight:600; margin:0 0 12px; color:var(--primary); scroll-margin-top:70px}
+h3{font-size:1.02rem; font-weight:600; margin:22px 0 8px; display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+p{margin:0 0 10px}
+a{color:var(--primary); text-decoration:none}
+a:hover{text-decoration:underline}
+.tabular{font-variant-numeric:tabular-nums}
+
+/* header */
+.hero{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px 20px 18px; margin-bottom:14px}
+.eyebrow{font-size:.76rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 6px}
+.hero .sub{color:var(--muted); font-size:.92rem; margin:8px 0 0}
+.factgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin-top:16px}
+.fact{background:var(--surface-2); border:1px solid var(--line); border-radius:10px; padding:10px 12px}
+.fact .k{font-size:.72rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted)}
+.fact .v{font-size:.98rem; font-weight:600; margin-top:2px}
+
+/* disclaimer */
+.note{background:var(--warn-soft); border:1px solid var(--line); border-left:3px solid var(--warn); border-radius:10px; padding:12px 14px; font-size:.9rem; color:var(--ink); margin-bottom:14px}
+.note b{color:var(--warn)}
+
+/* nav */
+.nav{position:sticky; top:0; z-index:10; background:var(--bg); padding:10px 0; margin:0 -18px 18px; border-bottom:1px solid var(--line)}
+.nav-inner{max-width:900px; margin:0 auto; padding:0 18px; display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+.pill{display:inline-block; padding:5px 12px; border-radius:999px; font-size:.82rem; border:1px solid var(--primary-line); color:var(--primary); background:var(--primary-soft)}
+.pill:hover{background:var(--primary); color:var(--surface); text-decoration:none}
+.themebtn{margin-left:auto; padding:5px 12px; border-radius:999px; font-size:.82rem; border:1px solid var(--line); color:var(--muted); background:var(--surface); cursor:pointer}
+
+/* section card */
+.card{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px 20px 22px; margin-bottom:16px}
+.card > h2{border-bottom:2px solid var(--primary-soft); padding-bottom:10px}
+
+/* badges */
+.badge{display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.03em; padding:2px 8px; border-radius:999px; vertical-align:middle; white-space:nowrap}
+.b-hot{background:var(--danger-soft); color:var(--danger); border:1px solid var(--danger)}
+.b-trap{background:var(--warn-soft); color:var(--warn); border:1px solid var(--warn)}
+.b-num{background:var(--primary-soft); color:var(--primary); border:1px solid var(--primary-line)}
+
+/* tables */
+.tw{overflow-x:auto; border:1px solid var(--line); border-radius:10px; margin:6px 0 14px}
+table{border-collapse:collapse; width:100%; min-width:520px; font-size:.92rem}
+thead th{background:var(--surface-2); color:var(--muted); font-size:.74rem; letter-spacing:.04em; text-transform:uppercase; text-align:left; padding:9px 12px; border-bottom:1px solid var(--line); white-space:nowrap}
+tbody td{padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+td code, .code{background:var(--primary-soft); color:var(--primary); border-radius:5px; padding:1px 6px; font-size:.85em; white-space:nowrap; font-family:"Cascadia Code",Consolas,monospace}
+.num-table td:first-child{white-space:normal}
+.num-table td:nth-child(2){font-weight:600; font-variant-numeric:tabular-nums; color:var(--primary); white-space:nowrap}
+
+/* callouts */
+.call{border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin:10px 0 14px; font-size:.93rem}
+.call-trap{background:var(--warn-soft); border-left:3px solid var(--warn)}
+.call-hot{background:var(--danger-soft); border-left:3px solid var(--danger)}
+.call-key{background:var(--primary-soft); border-left:3px solid var(--primary)}
+.call b{color:inherit}
+.call .lbl{font-weight:700; font-size:.78rem; letter-spacing:.04em; text-transform:uppercase; display:block; margin-bottom:4px}
+.call-trap .lbl{color:var(--warn)}
+.call-hot .lbl{color:var(--danger)}
+.call-key .lbl{color:var(--primary)}
+ul{margin:4px 0 12px; padding-left:22px}
+li{margin-bottom:5px}
+.mini{font-size:.82rem; color:var(--muted)}
+
+/* verify list */
+.verify{background:var(--surface-2); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-top:14px; font-size:.88rem}
+.verify h3{margin-top:0; font-size:.95rem}
+.verify code{background:var(--surface); border:1px solid var(--line)}
+
+footer{margin-top:24px; padding-top:18px; border-top:1px solid var(--line); font-size:.82rem; color:var(--muted)}
+footer a{color:var(--muted); text-decoration:underline}
+
+@media (max-width:480px){
+  .wrap{padding:24px 14px 60px}
+  h1{font-size:1.35rem}
+  .nav{margin-left:-14px; margin-right:-14px}
+  .nav-inner{padding:0 14px}
+}
+@media print{
+  .nav,.themebtn{display:none}
+  body{background:#fff; color:#000}
+  .card,.hero{break-inside:avoid; box-shadow:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow">考前速記 · 自製濃縮重點</p>
+    <h1>人身保險業務員資格測驗</h1>
+    <p class="sub">兩科高命中重點：<b>保險法規</b>＋<b>保險實務</b>。抓「最會考、最容易錯」的濃縮精華，考前一天掃一遍。</p>
+    <div class="factgrid">
+      <div class="fact"><div class="k">主辦</div><div class="v">壽險公會 LIA-ROC</div></div>
+      <div class="fact"><div class="k">保險法規</div><div class="v tabular">100題×1分／80分鐘</div></div>
+      <div class="fact"><div class="k">保險實務</div><div class="v tabular">50題×2分／60分鐘</div></div>
+      <div class="fact"><div class="k">及格標準</div><div class="v tabular">合計≥140且單科≥60</div></div>
+      <div class="fact"><div class="k">測驗方式</div><div class="v">電腦化 CBT（111.10起）</div></div>
+      <div class="fact"><div class="k">命題範圍</div><div class="v">統一教材＋示範條款＋管理規則＋保險法規</div></div>
+    </div>
+  </header>
+
+  <div class="note">
+    <b>使用說明與免責</b>：本頁為<b>自製考前速記草稿</b>，<b>非官方題庫、非考古題</b>。所有法條均於 2026-08-08 經<b>全國法規資料庫</b>逐條查證、稅務數字經<b>財政部官網</b>查證（來源見頁尾）。法規／示範條款／評議金額可能異動，<b>應考前一日請再至官方網站確認最新版</b>。標示 <span class="badge b-hot">高頻</span> 為最常考、<span class="badge b-trap">陷阱</span> 為最易錯、<span class="badge b-num">數字</span> 為必背數字。
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="pill" href="#law">保險法規</a>
+      <a class="pill" href="#law-num">法規·數字表</a>
+      <a class="pill" href="#prac">保險實務</a>
+      <a class="pill" href="#prac-num">實務·數字表</a>
+      <a class="pill" href="#final">考前一天</a>
+      <button class="themebtn" id="themebtn" type="button">切換深/淺色</button>
+    </div>
+  </nav>
+
+  <!-- ============ 保險法規 ============ -->
+  <section class="card" id="law">
+    <h2>科目一 · 保險法規</h2>
+
+    <h3>一、保險法總則</h3>
+    <div class="tw"><table>
+      <thead><tr><th>條號</th><th>白話重點</th><th>易錯陷阱</th></tr></thead>
+      <tbody>
+        <tr><td><code>§14–20</code></td><td>保險利益：財產「現有利益／期待利益／有效契約之利益」皆可。</td><td>—</td></tr>
+        <tr><td><code>§16</code> <span class="badge b-trap">陷阱</span></td><td>人身保險利益 4 類：①本人或<b>家屬</b> ②生活費／教育費所仰給之人 ③<b>債務人</b> ④為本人管理財產或利益之人。</td><td>「債務人」＝債權人可為債務人投保（方向別顛倒）。無保險利益契約失效（§17）。</td></tr>
+        <tr><td><code>§21–25</code></td><td>第一期保費應於契約生效前交付（§21）；因 §64 解除契約，已收保費不退（§25）。</td><td>保費由要保人交付（§22）。</td></tr>
+        <tr><td><code>§35</code></td><td>複保險＝同一保險利益、同一保險事故，與<b>數保險人</b>分別訂立數契約。</td><td>同一保險人多張≠複保險。</td></tr>
+        <tr><td><code>§36/§37</code></td><td>§36 應通知他保險人名稱及金額；§37 <b>惡意複保險</b>（故意不通知或圖不當得利）→契約<b>無效</b>。</td><td>善意複保險超額可比例返還保費（§23）、各保險人比例分擔（§38）。</td></tr>
+      </tbody>
+    </table></div>
+    <div class="call call-hot"><span class="lbl">經典陷阱 · 釋字576（93/4/23）</span>人身保險<b>不適用</b>複保險（§36/§37）。理由：人身保險非損害填補、無「保額超過標的價值」問題。（已查證：保險法§14–25、§35–38；司法院釋字第576號）</div>
+
+    <h3>二、保險契約</h3>
+    <div class="tw"><table>
+      <thead><tr><th>條號</th><th>白話重點</th><th>易錯陷阱／數字</th></tr></thead>
+      <tbody>
+        <tr><td><code>§64 告知義務</code> <span class="badge b-hot">高頻</span></td><td>對保險人<b>書面詢問</b>應據實說明；隱匿／遺漏／不實且足以變更或減少危險估計→保險人<b>得解除契約</b>（危險發生後亦同）。</td><td><b>除斥期間：知有解除原因後 1 個月／契約訂立後 2 年</b>，逾期不得解除。要保人證明危險發生非基於未說明事實者，不得解除。</td></tr>
+        <tr><td><code>§59 危險增加通知</code></td><td>行為所致達增費或終止程度→<b>事先</b>通知；非行為所致→<b>知悉後 10 日內</b>通知。</td><td>「行為所致 vs 非行為所致」通知時點不同。</td></tr>
+        <tr><td><code>§53 代位求償</code> <span class="badge b-trap">陷阱</span></td><td>財產保險：保險人給付後代位向第三人求償（不逾賠償金額）。</td><td><b>人身保險不適用代位</b>（非損害填補）。§53Ⅱ 第三人為家屬／受僱人→無代位權（除故意）。</td></tr>
+        <tr><td>契約撤銷權</td><td>收到保單<b>翌日起 10 日內</b>得撤銷、全額退費（free-look）。</td><td>此為<b>人壽保險單示範條款</b>所定、<b>非保險法本文</b>，以最新示範條款為準。</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>三、人身保險專章</h3>
+    <div class="tw"><table>
+      <thead><tr><th>條號</th><th>白話重點</th><th>易錯陷阱／數字</th></tr></thead>
+      <tbody>
+        <tr><td><code>§101</code></td><td>人壽保險：約定年限內死亡或屆期生存，給付保險金。</td><td>—</td></tr>
+        <tr><td><code>§109 自殺條款</code> <span class="badge b-hot">高頻</span></td><td>故意自殺不賠，但<b>退還保單價值準備金</b>；載明仍賠之條款於<b>訂約 2 年後</b>生效；<b>復效者自復效日起 2 年</b>重新起算。犯罪處死／拒捕／越獄致死不賠，但付足 2 年以上退保價金。</td><td>「2 年」是自殺條款關鍵；復效重新起算。</td></tr>
+        <tr><td><code>§110/§111</code></td><td>要保人得指定／變更受益人；除聲明放棄處分權外，得以契約或遺囑處分；<b>非經通知不得對抗保險人</b>。</td><td>受益人須請求時生存（§110Ⅱ）。</td></tr>
+        <tr><td><code>§112</code> <span class="badge b-hot">高頻</span></td><td>死亡保險金<b>約定於指定受益人</b>者，不得作為被保險人遺產。</td><td>與遺贈稅§16⑨呼應（見第八塊）。</td></tr>
+        <tr><td><code>§116 停效/復效</code> <span class="badge b-num">數字</span></td><td>保費到期未付，<b>催告到達後屆 30 日</b>效力停止；停效<b>6 個月內</b>清償本息→<b>翌日 0 時復效</b>；逾 6 個月申請，保險人 5 日內得要求可保證明、收到後 15 日內不拒絕視為同意；復效期限自停效日起<b>不得低於 2 年</b>。</td><td>數字密集必背。</td></tr>
+        <tr><td><code>§117</code></td><td>保費不得訴訟請求；付足 2 年以上不交付→僅得減額（不喪失價值）。</td><td>—</td></tr>
+        <tr><td><code>§119 解約金</code> <span class="badge b-num">數字</span></td><td>付足<b>1 年以上</b>，接到通知後<b>1 個月內</b>償付，不得少於保價金<b>3/4</b>。</td><td>三個數字一起考。</td></tr>
+        <tr><td><code>§120 質借</code></td><td>付足<b>1 年以上</b>得以保單質借。</td><td>—</td></tr>
+        <tr><td><code>§122 年齡不實</code> <span class="badge b-trap">陷阱</span></td><td>真實年齡<b>超過</b>承保限度→契約<b>無效</b>退費；少繳→補繳或比例減額；多繳→退溢繳。</td><td>超過限度＝無效；否則比例調整。</td></tr>
+        <tr><td><code>§125 健康保險</code></td><td>疾病、分娩及所致失能或死亡給付。</td><td>—</td></tr>
+        <tr><td><code>§131 傷害保險</code> <span class="badge b-hot">高頻</span></td><td>意外傷害＝<b>非由疾病引起之外來突發事故</b>。</td><td>三要件：外來、突發、非疾病。</td></tr>
+        <tr><td><code>§135-1 年金</code></td><td>生存期間或特定期間依約一次或分期給付。</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <div class="call call-key"><span class="lbl">定額給付 vs 損害填補</span>人壽、傷害、健康、年金屬<b>定額給付</b>→不適用複保險、不適用代位、無超額保險問題。（已查證：保險法§101、§109–112、§116–120、§122、§125、§131、§135-1）</div>
+
+    <h3>四、保險業務員管理規則</h3>
+    <div class="tw"><table>
+      <thead><tr><th>條號</th><th>白話重點</th><th>易錯陷阱</th></tr></thead>
+      <tbody>
+        <tr><td><code>§15 招攬行為</code></td><td>招攬定義 4 類（解釋商品／說明填要保書／轉送文件／其他授權）；<b>人身保險應親晤要保人及被保險人</b>；要保書<b>親簽並記載登錄字號</b>。</td><td>所屬公司負連帶責任。</td></tr>
+        <tr><td><code>§19 懲處</code> <span class="badge b-num">數字</span><span class="badge b-hot">高頻</span></td><td>（114/1/2 最新修正）17 款不得行為→按情節<b>1 年以下停止招攬</b>；<b>最近 5 年內受停止招攬處分期間累計達 2 年→撤銷登錄</b>。</td><td>「累計達 2 年→撤銷登錄」為新考點數字。</td></tr>
+      </tbody>
+    </table></div>
+    <p class="mini">§19 高頻列舉款：不實說明／不說明（①）、唆使不告知（②）、誇大不實招攬（⑤）、<b>代簽章或代填保險文件（⑦）</b>、慫恿轉保致損 churning（⑧）、<b>未經授權代收或挪用侵占保費（⑨）</b>、<b>登錄證借用（⑩）</b>、挪用款項或代保管保單印鑑（⑮）。（已查證：保險業務員管理規則§15、§19，§19 修正發布日 114/1/2）</p>
+
+    <h3>五、金融消費者保護法</h3>
+    <div class="tw"><table>
+      <thead><tr><th>條號</th><th>白話重點</th><th>易錯陷阱／數字</th></tr></thead>
+      <tbody>
+        <tr><td><code>§9 適合度</code></td><td>訂約前充分瞭解客戶資料，確保商品適合度（KYC-suitability）。</td><td>—</td></tr>
+        <tr><td><code>§10 說明義務</code></td><td>訂約前充分說明重要內容並揭露風險；複雜性高風險商品應錄音／錄影。</td><td>—</td></tr>
+        <tr><td><code>§11 / §11-3</code></td><td>違反致損負賠償責任（業者舉證免責）；懲罰性賠償：<b>故意 3 倍以下／過失 1 倍以下</b>。</td><td>—</td></tr>
+        <tr><td><code>§13 爭議處理</code> <span class="badge b-num">數字</span></td><td>先向業者<b>申訴</b>→業者 <b>30 日內</b>處理→不接受或逾期→<b>60 日內</b>向評議中心申請評議。</td><td>30 日／60 日。</td></tr>
+        <tr><td><code>§29</code></td><td>業者<b>事前書面同意</b>者，對評議決定於<b>一定額度以下應予接受（受拘束）</b>；額度由評議中心報金管會核定公告。</td><td>金額為公告非法條，見待確認清單。</td></tr>
+        <tr><td><code>§30</code></td><td>評議成立 <b>90 日內</b>得送法院核可；經核可與確定判決同一效力。</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p class="mini">（已查證：金融消費者保護法§9–13、§29–30）</p>
+
+    <h3>六、洗錢防制／資恐（考點方向）</h3>
+    <div class="tw"><table>
+      <thead><tr><th>條號</th><th>白話重點</th></tr></thead>
+      <tbody>
+        <tr><td><code>§7</code></td><td>建立防制洗錢／打擊資恐內控制度：作業程序、在職訓練、專責人員、風險評估報告、稽核。</td></tr>
+        <tr><td><code>§8 確認客戶身分 CDD/KYC</code></td><td>以風險為基礎、<b>含實質受益人審查</b>；資料自業務關係終止起<b>至少保存 5 年</b>；對重要政治性職務人士（PEP）加強審查。</td></tr>
+        <tr><td><code>§10</code></td><td>交易紀錄自交易完成起<b>至少保存 5 年</b>。</td></tr>
+        <tr><td><code>§12 CTR</code></td><td>達一定金額之<b>通貨交易申報</b>向調查局。</td></tr>
+        <tr><td><code>§13 STR</code></td><td><b>疑似洗錢／資恐交易申報</b>，交易未完成亦申報。</td></tr>
+      </tbody>
+    </table></div>
+    <p class="mini">實質受益人：最終控制之自然人（通常持股／表決權 25% 以上，依 CDD 辦法子法）。（已查證：洗錢防制法§7、§8、§10、§12、§13）</p>
+
+    <h3>七、個資法（招攬個資運用）</h3>
+    <div class="tw"><table>
+      <thead><tr><th>條號</th><th>白話重點</th><th>易錯陷阱</th></tr></thead>
+      <tbody>
+        <tr><td><code>§8 蒐集告知</code></td><td>向當事人蒐集應告知：機構名稱、目的、類別、利用期間／地區／對象／方式、當事人權利、不提供之影響。</td><td>履行法定義務必要、當事人明知等得免告知。</td></tr>
+        <tr><td><code>§19 蒐集/處理要件</code></td><td>非公務機關須<b>特定目的</b>＋8 款之一（契約關係、當事人同意、合法公開等）。</td><td>—</td></tr>
+        <tr><td><code>§20 目的外利用</code> <span class="badge b-trap">陷阱</span></td><td>原則限特定目的必要範圍；<b>行銷時當事人拒絕應即停止</b>，首次行銷須提供拒絕方式。</td><td>行銷退出權。</td></tr>
+      </tbody>
+    </table></div>
+    <p class="mini">補充：個資法安全維護原§27 已刪除移列<b>§20-1</b>（2025/11 罰則加重至 1,500 萬）。業務員考試以蒐集告知／目的外／同意為主。（已查證：個人資料保護法§8、§19、§20）</p>
+
+    <h3>八、遺產及贈與稅法（人身保險相關） <span class="badge b-hot">高頻</span></h3>
+    <ul>
+      <li><b>§16 第 9 款</b>：約定於被繼承人死亡時給付其<b>指定受益人</b>之<b>人壽保險金額</b>（及軍公教／勞農保險金額及互助金）<b>不計入遺產總額</b>。（正確引用是「§16 第 9 款」，非「§16-9」）</li>
+      <li><b>保險法§112</b>：死亡保險金約定受益人者，不得作為被保險人遺產（兩條呼應：指定受益人＋死亡給付＝原則不計遺產）。</li>
+      <li><b>界線＝實質課稅原則</b>：明文依據為<b>納稅者權利保護法§7</b>（原稅捐稽徵法§12-1 已刪除，勿再引用）。</li>
+    </ul>
+    <div class="call call-trap"><span class="lbl">實質課稅 · 八大態樣（函釋／判決歸納，非法條明文）</span>①帶病投保 ②躉繳 ③高齡投保 ④短期（投保後短期死亡）⑤鉅額投保 ⑥舉債投保 ⑦密集投保 ⑧保費約等於保險金（重儲蓄化）。命中其一或數項→國稅局得認定規避遺產稅，將保險金計入遺產課稅。（已查證：遺贈稅法§16；保險法§112；納保法§7；稅捐稽徵法§12-1 已刪除）</div>
+
+    <h2 id="law-num" style="margin-top:26px">法規科 · 數字必背表 <span class="badge b-num">數字</span></h2>
+    <div class="tw"><table class="num-table">
+      <thead><tr><th>主題</th><th>數字</th><th>條號</th></tr></thead>
+      <tbody>
+        <tr><td>告知義務解除權除斥期間</td><td>知情後 1 個月／訂約後 2 年</td><td>保險法§64</td></tr>
+        <tr><td>自殺條款生效</td><td>訂約（或復效）後 2 年</td><td>§109</td></tr>
+        <tr><td>危險增加通知（非行為所致）</td><td>知悉後 10 日內</td><td>§59</td></tr>
+        <tr><td>人壽保險停效</td><td>催告到達後屆 30 日</td><td>§116</td></tr>
+        <tr><td>復效</td><td>6 個月內清償翌日 0 時復效；逾 6 月申請 5 日內得要求可保證明、15 日內不拒絕視同意；復效期限自停效日起不低於 2 年</td><td>§116</td></tr>
+        <tr><td>解約金</td><td>付足 1 年以上、通知後 1 個月內償付、不少於保價金 3/4</td><td>§119</td></tr>
+        <tr><td>保單質借</td><td>付足 1 年以上</td><td>§120</td></tr>
+        <tr><td>減額（不喪失價值）／犯罪致死退保價金</td><td>付足 2 年以上</td><td>§117／§109</td></tr>
+        <tr><td>金消法 申訴／評議</td><td>業者 30 日處理；不服 60 日內申請評議；成立 90 日內送法院核可</td><td>金消法§13／§30</td></tr>
+        <tr><td>洗防法 紀錄保存</td><td>客戶身分資料、交易紀錄至少 5 年</td><td>洗防法§8／§10</td></tr>
+        <tr><td>懲罰性賠償</td><td>故意 3 倍／過失 1 倍以下</td><td>金消法§11-3</td></tr>
+        <tr><td>（干擾選項）遺產不計入</td><td>日常器具 72 萬／職業工具 40 萬</td><td>遺贈稅§16⑥⑦</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="verify">
+      <h3>需再確認清單（勿背舊數字）</h3>
+      <ul>
+        <li><b>契約撤銷權「翌日起 10 日」</b>：出自人壽保險單示範條款（金管會示範條款），非保險法本文；以最新示範條款為準。</li>
+        <li><b>金消法評議拘束「一定額度」金額</b>：由評議中心報金管會核定公告（非法條明文），分「保險給付型／非給付型」兩級距；以評議中心最新公告核對，勿背舊教材數字。</li>
+        <li><b>實質受益人 25% 門檻</b>：出自洗防法 CDD 辦法（子法），母法僅載「含實質受益人審查」，方向記憶即可。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 保險實務 ============ -->
+  <section class="card" id="prac">
+    <h2>科目二 · 保險實務</h2>
+
+    <h3>1. 人身保險概論</h3>
+    <ul>
+      <li><b>四大類</b>：人壽（以生命為標的）、健康（疾病、分娩及所致失能／死亡）、傷害（<b>意外三要件：外來、突發、非疾病所致</b>）、年金（生存期間分期給付）。</li>
+      <li><b>危險管理方法</b>：控制型＝規避／損失預防／損失抑制／分散；理財型＝自留＋<b>移轉（保險屬移轉的一種）</b>。</li>
+      <li><b>經營三基礎</b>：大數法則、損失分攤、<b>對價平衡／收支相等原則</b>（保費現值＝給付現值）。</li>
+    </ul>
+    <div class="call call-trap"><span class="lbl">易錯</span>①「規避」＝根本不做該行為（不搭機）、「自留」＝自己扛（不投保），<b>保險是「移轉」不是規避</b>。②傷害險主要費率因子是<b>職業等級</b>，非年齡性別。③意外核心是「非疾病所致」，疾病引發的結果不算意外。</div>
+
+    <h3>2. 人壽保險商品（比較題常客）</h3>
+    <div class="tw"><table>
+      <thead><tr><th>商品</th><th>保什麼</th><th>一定賠?</th><th>保費</th><th>適合</th></tr></thead>
+      <tbody>
+        <tr><td>定期壽險 Term</td><td>特定期間身故</td><td>❌到期生存不賠</td><td>最低</td><td>房貸／家庭責任期、預算有限</td></tr>
+        <tr><td>終身壽險</td><td>終身身故</td><td>✅（人終有一死）</td><td>中高</td><td>終身保障、遺產稅源、傳承</td></tr>
+        <tr><td>生存保險</td><td>只保「生存到期」</td><td>生存才賠</td><td>—</td><td>純儲蓄（多併入養老）</td></tr>
+        <tr><td>生死合險（養老）</td><td>生存到期＋期間身故都賠</td><td>✅</td><td>最高</td><td>強迫儲蓄、教育／退休金</td></tr>
+      </tbody>
+    </table></div>
+    <div class="call call-trap"><span class="lbl">易錯</span>①同條件保費 <b>生死合險＞終身＞定期</b>。②<b>定期壽險「不一定賠」</b>（生存到期無給付）是最愛考陷阱。③生存保險≠生死合險。④附約依附主約，<b>主約停效附約隨之停效</b>。</div>
+
+    <h3>3. 利變型／投資型／分紅</h3>
+    <ul>
+      <li><b>利率變動型</b>：<b>宣告利率（浮動、非保證、每期宣告）vs 預定利率（發單時固定）</b>；增額回饋分享金＝(宣告利率−預定利率)×保價金，<b>宣告&gt;預定才有</b>。風險仍由保險公司承擔（有最低保證）。</li>
+      <li><b>投資型</b>：變額壽險(VL)、<b>變額萬能壽險(VUL，彈性繳費＋可調保額，最常見)</b>、變額年金(VA)。<b>分離帳戶</b>＝資產與公司一般帳戶分離、專屬要保人，<b>公司倒閉債權人不得追償分離帳戶</b>；<b>投資風險由要保人自負、不保本</b>；保險成本（危險保費）<b>隨年齡遞增</b>從帳戶扣。</li>
+      <li><b>分紅保單三大紅利來源（三差益）</b>：<b>利差益、死差益、費差益</b>。分紅方式：現金／購買增額繳清／抵繳保費／儲存生息。</li>
+    </ul>
+    <div class="call call-trap"><span class="lbl">易錯</span>①宣告利率≠實際報酬率、<b>不保證、會變動</b>。②利變型≠投資型（利變無分離帳戶、風險在公司）。③投資型保險成本隨年齡增加變貴。④<b>利變型的增額回饋只吃「利差」；分紅吃三差</b>，兩者不同。</div>
+
+    <h3>4. 年金保險</h3>
+    <ul>
+      <li><b>給付起點</b>：即期年金（躉繳後隨即給付、<b>無累積期</b>）vs 遞延年金（有累積期，期滿再給付）。</li>
+      <li><b>給付金額</b>：定額年金（固定）vs 變額年金（隨投資帳戶變動、屬投資型）。</li>
+      <li>兩階段：<b>累積期→給付期</b>；生存年金＝生存才領（<b>活越久領越多</b>）；保證期間／金額年金：身故未領滿由受益人續領。</li>
+    </ul>
+    <div class="call call-trap"><span class="lbl">易錯</span>①年金對抗的是<b>長壽風險（活太久錢不夠）</b>，不是死亡風險。②<b>即期年金無累積期</b>；遞延年金累積期內身故通常退還保價金／已繳保費。</div>
+
+    <h3>5. 保費結構與精算（方向題必考）</h3>
+    <ul>
+      <li>總（營業）保費＝<b>純保費（危險保費＋儲蓄保費）＋附加保費（費用、佣金、利潤）</b>。</li>
+      <li><b>三大預定率 → 保費方向</b>：<b>預定利率↑ → 保費↓（反向！最愛考）</b>；預定死亡率↑ → 死亡險保費↑、生存險／年金保費↓；預定費用率↑ → 保費↑（正向）。</li>
+      <li><b>保單價值準備金（保價金）＝要保人的錢</b>（解約金、保單借款、自動墊繳皆以此為基礎）；<b>責任準備金＝保險公司依法提存的負債（監理用）</b>。</li>
+      <li>解約金＝保價金−解約費用（<b>早年解約金常低於已繳保費、甚至為 0</b>）。自然保費逐年遞增；平準保費前多後少。</li>
+    </ul>
+    <div class="call call-hot"><span class="lbl">最常設計的陷阱</span><b>保價金（要保人權益）vs 責任準備金（公司負債）別混淆</b>；<b>預定利率↑→保費↓（反向）</b>。這兩題幾乎必出。</div>
+
+    <h3>6. 核保（危險選擇）</h3>
+    <ul>
+      <li><b>逆選擇</b>：高危險群更想投保，<b>核保目的就是防逆選擇</b>。</li>
+      <li><b>危險分類</b>：優良體(減費)／標準體／<b>次標準體（加費、削減給付、批註除外——不是一律拒保）</b>／拒保。</li>
+      <li>工具：要保書告知、體檢／非體檢件、業務員報告書、<b>財務核保（高保額防道德危險）</b>、複核保。</li>
+      <li><b>生命表</b>：國民生命表（全體國民）vs <b>經驗生命表（壽險業實際經驗，用於費率／準備金）</b>。</li>
+    </ul>
+    <div class="call call-trap"><span class="lbl">易錯</span>次標準體≠拒保（可加費承保）；健康告知不實會牽動理賠（連動§64）。</div>
+
+    <h3>7. 理賠實務</h3>
+    <ul>
+      <li><b>等待期（觀察期）</b>：防帶病投保；癌症險常見 90 天、疾病住院醫療常見 30 天（依商品條款）；<b>傷害險無等待期</b>。</li>
+      <li><b>§109 自殺</b>：故意自殺不賠、退保價金；「自殺仍賠」條款<b>訂約滿 2 年才生效、復效者自復效日重新起算</b>；犯罪處死／拒捕／越獄致死不賠。</li>
+      <li><b>§121 受益人故意致死→喪失受益權</b>；無受益人時作為遺產；<b>要保人故意致死→不賠</b>。</li>
+      <li><b>§64 告知義務違反</b>：得解除契約（知情起 1 個月內、且訂約滿 2 年不得解除），事故不賠、退保價金；<b>但未告知事實與危險發生無因果關係→仍須賠</b>。</li>
+      <li><b>§103 代位不適用人身保險 <span class="badge b-hot">高頻</span></b>——「生命無價、不得代位」超高頻。</li>
+      <li><b>§65 請求權時效＝自得請求日起 2 年</b>。</li>
+      <li><b>契約撤銷權（示範條款）＝收到保單翌日起 10 日內</b>可撤銷、全額退費。</li>
+      <li><b>§116 停效/復效</b>：催告到達後屆 30 日停效；停效日起 6 個月內清償→翌日恢復；逾 6 月申請可要求可保證明（5 日內提出、15 日內不拒絕視同意）；復效期限自停效日起不低於 2 年。</li>
+    </ul>
+
+    <h3>8. 業務員職業道德與招攬實務</h3>
+    <ul>
+      <li><b>銷售流程（常見九步）</b>：主顧開發→約訪→接觸面談→<b>需求分析(FNA)</b>→建議書說明→拒絕處理→促成→遞送保單→售後服務與轉介。</li>
+      <li><b>KYC＋KYP＋適合度分析</b>（投資型必做風險屬性評估）；<b>最大誠信原則</b>＝雙向（要保人告知＋保險人說明）。</li>
+      <li><b>不當招攬</b>：誇大不實、以存款／其他名義誤導、<b>代簽名／代填要保書</b>、<b>不當勸誘解舊約買新約（不當轉保）</b>、隱匿條款、挪用保費、以佣金折讓／贈品利誘。</li>
+      <li><b>保單活化</b>＝終身壽險保價金轉換為醫療／長照／年金給付（適高齡）；<b>孤兒保單</b>＝原業務員離職、公司改派人接手服務的保單。DM／廣告須經公司核可、不得誇大、投資型須揭露「不保證」。</li>
+    </ul>
+    <div class="call call-hot"><span class="lbl">必考違規題</span>代客戶簽名、未經同意挪用保費、勸誘不當轉保——都是必考的違規／懲處題。</div>
+
+    <h2 id="prac-num" style="margin-top:26px">實務科 · 數字必背表（2026／115年度適用） <span class="badge b-num">數字</span></h2>
+
+    <div class="call call-hot"><span class="lbl">級距門檻是本科最大地雷</span>免稅額、扣除額、贈與 244 萬在 113 年 8 月教材已定、答題安全；但<b>課稅「級距門檻」在 114/1/1 才調高</b>。統一教材(113年8月版)可能仍印舊級距——<b>作答看題目給的年度：標「114年起」用新門檻；未標年度或依教材舊題常見舊門檻。兩組都要記。</b></div>
+
+    <h3>A. 遺產稅（115年度，財政部官方）</h3>
+    <div class="tw"><table class="num-table">
+      <thead><tr><th>項目</th><th>金額</th></tr></thead>
+      <tbody>
+        <tr><td>免稅額</td><td>1,333 萬</td></tr>
+        <tr><td>配偶扣除額</td><td>553 萬</td></tr>
+        <tr><td>直系血親卑親屬扣除額</td><td>56 萬／人（未成年按距成年年數每年加扣 56 萬）</td></tr>
+        <tr><td>父母扣除額</td><td>138 萬／人</td></tr>
+        <tr><td>重度以上身心障礙特別扣除額</td><td>693 萬／人</td></tr>
+        <tr><td>受扶養兄弟姊妹、祖父母扣除額</td><td>56 萬／人</td></tr>
+        <tr><td>喪葬費扣除額</td><td>138 萬</td></tr>
+      </tbody>
+    </table></div>
+    <p class="mini"><b>遺產稅級距（114/1/1起，2026沿用）</b>：課稅遺產淨額 ≤5,621萬→10%（累進差額0）；5,621萬~1億1,242萬→15%（差額281.05萬）；&gt;1億1,242萬→20%（差額843.15萬）。<br>（舊級距 106/5–113/12：5,000萬／1億，差額250萬／750萬——教材舊題可能仍用此組）</p>
+
+    <h3>B. 贈與稅（115年度，財政部官方）</h3>
+    <ul>
+      <li><b>免稅額＝每人每年 244 萬</b>（自 2021/11/24 未變）。</li>
+      <li><b>級距（114年起）</b>：課稅贈與淨額 ≤2,811萬→10%（0）；2,811萬~5,621萬→15%（差額140.55萬）；&gt;5,621萬→20%（差額421.6萬）。<span class="mini">（舊級距：2,500萬／5,000萬，差額125萬／375萬）</span></li>
+    </ul>
+
+    <h3>C. 保險相關稅務／法定數字（高頻）</h3>
+    <div class="tw"><table class="num-table">
+      <thead><tr><th>項目</th><th>數字</th><th>依據</th></tr></thead>
+      <tbody>
+        <tr><td>指定受益人死亡保險金不列入遺產</td><td>—</td><td>保險法§112＋遺贈稅§16①⑨</td></tr>
+        <tr><td>最低稅負制 個人基本所得額免稅額</td><td>750 萬</td><td>所得基本稅額條例</td></tr>
+        <tr><td>最低稅負制 保險死亡給付免稅額（受益人與要保人非同一人之壽險及年金）</td><td>3,740 萬（原3,330萬調高）</td><td>同上</td></tr>
+        <tr><td>未滿15歲被保險人喪葬費用保險金上限（＝喪葬費扣除額半數）</td><td>69 萬（138萬÷2）</td><td>保險法§107</td></tr>
+        <tr><td>告知義務違反解除權</td><td>知情起1個月／訂約後2年</td><td>保險法§64</td></tr>
+        <tr><td>保險金請求權時效</td><td>2 年</td><td>保險法§65</td></tr>
+        <tr><td>自殺條款生效</td><td>訂約後2年（復效者自復效日起算）</td><td>保險法§109</td></tr>
+        <tr><td>停效催告後失效</td><td>催告到達屆30日</td><td>保險法§116</td></tr>
+        <tr><td>復效寬限／申請期</td><td>停效日起6個月內清償即復效；復效期限不低於2年</td><td>保險法§116</td></tr>
+        <tr><td>契約撤銷權（free-look）</td><td>收到保單翌日起10日內</td><td>人壽保險單示範條款</td></tr>
+      </tbody>
+    </table></div>
+    <p class="mini">（待確認：等待期 30／90 天為各商品示範條款常見值，實際依投保商品條款；經驗生命表版本與「招攬九大流程」確切步序，以壽險公會現行統一教材版本為準。）</p>
+  </section>
+
+  <!-- ============ 考前一天 ============ -->
+  <section class="card" id="final">
+    <h2>考前一天 · 三個地雷區</h2>
+    <div class="call call-hot"><span class="lbl">1 · 稅務級距門檻</span>免稅額(1,333萬)、扣除額、贈與(244萬)答題安全；但<b>課稅級距 114/1/1 才調高（遺產 5,621萬／1.1242億、贈與 2,811萬／5,621萬）</b>。教材版本較舊時，算稅範例可能仍用舊門檻(5,000萬／1億、2,500萬／5,000萬)——<b>看題目給的年度或教材版本作答，兩組都記。</b></div>
+    <div class="call call-hot"><span class="lbl">2 · 兩對最愛混淆概念</span>①<b>保價金(要保人) vs 責任準備金(公司負債)</b>；②<b>預定利率↑→保費↓（反向）</b>。這兩個幾乎必出。</div>
+    <div class="call call-key"><span class="lbl">3 · 純記憶送分題（考前刷一遍法規/實務數字表）</span>代位不適用人身保險(§103)、自殺2年(§109)、告知1個月/2年(§64)、時效2年(§65)、撤銷10日、催告30日、復效2年、未滿15歲喪葬費保額上限69萬——全是送分題。</div>
+    <p class="mini">最後叮嚀：進場只帶身分證正本＋必需文具；電子計算機、手機、智慧手錶一律不得使用（違者該科零分）。專業科目未滿20分不准入場、超過15分鐘未入場不得入場。</p>
+  </section>
+
+  <footer>
+    <p><b>查證來源與版本</b>（查詢日 2026-08-08）：</p>
+    <p>法規——全國法規資料庫：保險法 G0390002、保險業務員管理規則 G0390016（§19 最新修正 114/1/2）、金融消費者保護法 G0380226、洗錢防制法 G0380131、個人資料保護法 I0050021、遺產及贈與稅法 G0340072、納稅者權利保護法 G0340142、稅捐稽徵法 G0340001（§12-1 已刪除）、司法院釋字第576號。</p>
+    <p>稅務數字——財政部全球資訊網／稅務入口網（115年度遺產稅免稅額及各項扣除額、114/1/1起課稅級距、115年贈與稅免稅額244萬）；最低稅負免稅額與保險死亡給付免稅額經會計師事務所交叉佐證。</p>
+    <p>考試資訊——中華民國人壽保險商業同業公會（壽險公會）人身保險業務員資格測驗頁。</p>
+    <p style="margin-top:10px"><b>免責</b>：本頁為如菓自製考前速記，非官方題庫、非考古題，僅供準備參考。法規／示範條款／評議金額／教材數字可能異動，應考前請以官方最新版為準。示範條款與評議金額屬行政規則／公告，未列入法規庫查證範圍，已於各處標示待確認。</p>
+  </footer>
+
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('themebtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.getAttribute('data-theme');
+    var next = cur==='dark' ? 'light' : (cur==='light' ? 'dark' : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'light':'dark'));
+    document.documentElement.setAttribute('data-theme',next);
+  });
+})();
+</script>
+</body>
+</html>
